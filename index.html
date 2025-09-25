@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clipboard App</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .header {
+      background: url('bg-header-desktop.png') no-repeat center top;
+      background-size: cover;
+      padding: 100px 20px 50px;
+    }
+
+    .logo {
+      width: 50px;
+      margin-bottom: 20px;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .header p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      font-size: 1.1rem;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      border-radius: 25px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn.ios {
+      background-color: hsl(171, 66%, 44%);
+    }
+
+    .btn.mac {
+      background-color: hsl(233, 100%, 69%);
+    }
+
+    .features {
+      padding: 80px 20px;
+      background-color: #f4f4f4;
+    }
+
+    .feature-img {
+      width: 100%;
+      max-width: 700px;
+      margin-bottom: 50px;
+    }
+
+    .feature-content {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .access {
+      padding: 80px 20px;
+    }
+
+    .devices-img {
+      width: 100%;
+      max-width: 600px;
+      margin-top: 30px;
+    }
+
+    .workflow {
+      padding: 80px 20px;
+      background-color: #f4f4f4;
+    }
+
+    .workflow-tools {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .tool {
+      max-width: 300px;
+    }
+
+    .tool img {
+      height: 40px;
+      margin-bottom: 20px;
+    }
+
+    .brands {
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .brands img {
+      height: 40px;
+    }
+
+    .downloads {
+      padding: 60px 20px;
+    }
+
+    /* ===== Footer Styles (New Layout) ===== */
+    .footer {
+      background-color: #f4f4f4;
+      padding: 40px 20px;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+    }
+
+    .footer-logo {
+      width: 50px;
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      height: 80px;
+      gap: 10px 40px;
+      flex: 1;
+    }
+
+    .footer-links a {
+      color: #333;
+      text-decoration: none;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 15px;
+    }
+
+    .footer-socials img {
+      height: 24px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .footer-links {
+        flex-direction: row;
+        justify-content: center;
+        height: auto;
+        margin: 20px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <img src="logo.svg" alt="Logo" class="logo" />
+    <h1>A history of everything you copy</h1>
+    <p>Clipboard allows you to track and organize everything you copy. Instantly access your clipboard on all your devices.</p>
+    <div class="btn-container">
+      <a href="#" class="btn ios">Download for iOS</a>
+      <a href="#" class="btn mac">Download for Mac</a>
+    </div>
+  </header>
+
+  <section class="features">
+    <img src="image-computer.png" alt="Computer" class="feature-img" />
+    <div class="feature-content">
+      <div class="card">
+        <h3>Quick Search</h3>
+        <p>Easily search your snippets by content, category, web address, application, and more.</p>
+      </div>
+      <div class="card">
+        <h3>iCloud Sync</h3>
+        <p>Instantly saves and syncs snippets across all your devices.</p>
+      </div>
+      <div class="card">
+        <h3>Complete History</h3>
+        <p>Retrieve any snippets from the first moment you started using the app.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="access">
+    <h2>Access Clipboard anywhere</h2>
+    <p>Whether you’re on the go, or at your computer, you can access all your Clipboard snippets in a few simple clicks.</p>
+    <img src="image-devices.png" alt="Devices" class="devices-img" />
+  </section>
+
+  <section class="workflow">
+    <h2>Supercharge your workflow</h2>
+    <p>We’ve got the tools to boost your productivity.</p>
+    <div class="workflow-tools">
+      <div class="tool">
+        <img src="icon-blacklist.svg" alt="Blacklist" />
+        <h3>Create blacklists</h3>
+        <p>Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
+      </div>
+      <div class="tool">
+        <img src="icon-text.svg" alt="Plain Text" />
+        <h3>Plain text snippets</h3>
+        <p>Remove unwanted formatting from copied text for a consistent look.</p>
+      </div>
+      <div class="tool">
+        <img src="icon-preview.svg" alt="Preview" />
+        <h3>Sneak preview</h3>
+        <p>Quick preview of all snippets on your Clipboard for easy access.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="brands">
+    <img src="logo-google.png" alt="Google" />
+    <img src="logo-ibm.png" alt="IBM" />
+    <img src="logo-microsoft.png" alt="Microsoft" />
+    <img src="logo-hp.png" alt="HP" />
+    <img src="logo-vector-graphics.png" alt="Vector Graphics" />
+  </section>
+
+  <section class="downloads">
+    <h2>Clipboard for iOS and Mac OS</h2>
+    <p>Available for free on the App Store. Download for Mac or iOS, sync with iCloud and you’re ready to start adding to your clipboard.</p>
+    <div class="btn-container">
+      <a href="#" class="btn ios">Download for iOS</a>
+      <a href="#" class="btn mac">Download for Mac</a>
+    </div>
+  </section>
+
+  <!-- Updated Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <img src="logo.svg" alt="Logo" class="footer-logo" />
+
+      <div class="footer-links">
+        <a href="#">FAQs</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Press Kit</a>
+        <a href="#">Install Guide</a>
+      </div>
+
+      <div class="footer-socials">
+        <img src="icon-facebook.svg" alt="Facebook" />
+        <img src="icon-twitter.svg" alt="Twitter" />
+        <img src="icon-instagram.svg" alt="Instagram" />
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
